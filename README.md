@@ -17,4 +17,4 @@ PhD candidate at the Shenzhen Institute of Advanced Technology, Chinese Academy 
 
 This repository hosts my academic website, built with Jekyll and the [al-folio](https://github.com/alshedivat/al-folio) theme. See [installation](INSTALL.md) and [customization](CUSTOMIZE.md) instructions for the underlying theme.
 
-The repository contains website source and academic content, rather than research model implementations. The theme's license is retained in [LICENSE](LICENSE).
+The theme's license is retained in [LICENSE](LICENSE).
