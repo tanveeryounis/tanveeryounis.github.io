@@ -67,3 +67,7 @@ Baseline: `b26e4661803a0bd0bb71dfb5ad124f8cce271d0b`.
 - Added a Print / Save PDF button using the browser's native print dialog.
 - Added CV-only A4 print styles that hide navigation, sidebar, footer and print controls, expand the central content, and preserve the existing CV typography and card structure.
 - Kept the screen layout and CV data unchanged; no PDF file is generated or attached by the site.
+
+## 2026-12-09 — CV print heading
+
+- Hidden the page title and introductory description in the printed CV only. The online header remains unchanged.
