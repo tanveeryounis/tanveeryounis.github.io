@@ -1,15 +1,13 @@
 cv:
   name: Tanveer Younis
-  label: PhD Candidate | Computer Vision
+  label: PhD Candidate | 3D Computer Vision and Neural Rendering
   email: younis@siat.ac.cn
   location: Shenzhen, China
   image: ""
-  summary: PhD Candidate in Computer Vision and Pattern Recognition at Shenzhen Institute of Advanced Technology (SIAT), Chinese Academy of Sciences. Research focuses on sparse-view 3D reconstruction, novel view synthesis, and 3D Gaussian Splatting. Strong background in deep learning and computer vision with teaching and publication experience.
+  summary: PhD candidate in 3D computer vision and neural rendering at SIAT, Chinese Academy of Sciences. Research focuses on sparse-view reconstruction, novel view synthesis, Gaussian Splatting, and generative diffusion models.
 
   social_networks:
     - network: GitHub
-      username: tanveeryounis
-    - network: LinkedIn
       username: tanveeryounis
 
   sections:
@@ -17,7 +15,7 @@ cv:
       - institution: Shenzhen Institute of Advanced Technology (SIAT), Chinese Academy of Sciences
         location: Shenzhen, China
         url: https://www.siat.ac.cn/en/
-        area: Computer Vision and Pattern Recognition
+        area: Computer Applied Technology
         studyType: PhD
         start_date: 2023-09-01
         end_date: present
@@ -45,6 +43,14 @@ cv:
           - "Final Year Project: Face Recognition System using PCA in MATLAB"
 
     Experience:
+      - company: Shenzhen VisuCA Key Laboratory, SIAT
+        position: Doctoral Researcher
+        location: Shenzhen, China
+        start_date: 2023-09-01
+        end_date: present
+        highlights:
+          - "Sparse-view reconstruction using Gaussian Splatting and diffusion priors"
+          - "Calibration-free novel view synthesis from a single image"
       - company: Riphah International University
         position: Lecturer
         location: Faisalabad, Pakistan
@@ -55,7 +61,7 @@ cv:
           - "Supervised student projects in computer vision and software development"
 
       - company: NFC-IEFR
-        position: Lab Demonstrator
+        position: Laboratory Engineer
         location: Faisalabad, Pakistan
         start_date: 2016-01-01
         end_date: 2018-06-30
@@ -64,16 +70,36 @@ cv:
 
     Publications:
       - title: "SplatFusion: Training-Free 3D Scene Completion from Sparse Views Using Temporal Diffusion Priors and Gaussian Splatting"
-        authors:
-          - Tanveer Younis
-          - Dawar Khan
-          - Zhanglin Cheng
-        publisher: International Conference on 3D Vision (3DV)
-        releaseDate: 2026-01-01
-        summary: "A training-free framework leveraging pretrained video diffusion priors with Scene-Consistent Temporal Guidance (SCTG) for sparse-view 3D reconstruction from only 2-3 wide-baseline images."
-
+        publisher: International Conference on 3D Vision (3DV), 2026
+        summary: "Tanveer Younis, Dawar Khan, Zhanglin Cheng. pp. 1895–1904."
+        url: https://doi.org/10.1109/3DV69130.2026.00179
+      - title: "E3D-NVS: Novel View Synthesis from a Single Unposed Image Using Explicit 3D Representation"
+        publisher: Computers & Graphics 138, 2026
+        summary: "Tanveer Younis, Dawar Khan, Zhanglin Cheng. Article 104640."
+        url: https://doi.org/10.1016/j.cag.2026.104640
+      - title: "EGSplat: Multiview Evidence-Guided Optimization for Sparse-View 3D Gaussian Splatting"
+        publisher: arXiv preprint, 2026
+        summary: "Tanveer Younis, Zhanglin Cheng."
+        url: https://arxiv.org/abs/2612.05541
+      - title: "Sparse-View 3D Reconstruction: Recent Advances and Open Challenges"
+        publisher: arXiv preprint, 2025
+        summary: "Tanveer Younis, Zhanglin Cheng."
+        url: https://arxiv.org/abs/2507.16406
+      - title: "An Efficient Ensemble Approach for Fake Reviews Detection"
+        publisher: International Conference on Artificial Intelligence (ICAI), 2023
+        summary: "A. Iqbal, M. A. Rauf, M. Zubair, T. Younis. pp. 70–75."
+      - title: "A Review of Current Security Issues in Internet of Things"
+        publisher: Springer, 2019
+        summary: "M. Ahmad, T. Younis, M. A. Habib, R. Ashraf, S. H. Ahmed. pp. 11–23."
 
     Awards:
+      - title: CAS-ANSO Scholarship
+        awarder: CAS-ANSO
+        date: 2021
+      - title: Ignite ICT R&D Project Funding
+        awarder: Ignite
+        date: 2020
+        summary: "Supervisor, AI-Based Behavior Analysis."
       - title: Gold Medal
         authors:
           - "National Textile University, Faisalabad, Pakistan"
@@ -83,19 +109,16 @@ cv:
 
     Skills:
       - name: Programming Languages
-        level: Expert
         icon: fa-solid fa-code
-        keywords: "Python, MATLAB, C/C++, C#, Java, SQL, PHP, HTML, CSS"
+        keywords: "Python, C/C++, MATLAB, C#, SQL"
 
       - name: Computer Vision & AI
-        level: Expert
         icon: fa-solid fa-eye
         keywords: "3D Gaussian Splatting, Novel View Synthesis, Deep Learning, Generative Models, Sparse-View Reconstruction, Point Cloud Processing"
 
       - name: Tools & Frameworks
-        level: Advanced
         icon: fa-solid fa-wrench
-        keywords: "PyTorch, OpenCV, MATLAB, Anaconda, Linux, NS-2"
+        keywords: "PyTorch, OpenCV, Open3D, Blender, Unity3D, Linux, Git, LaTeX"
 
     Languages:
       - name: English
@@ -104,7 +127,3 @@ cv:
       - name: Urdu
         summary: "Native"
 
-    References:
-      - name: Prof. Zhanglin Cheng
-        icon: fa-solid fa-user
-        reference: "Supervisor, Shenzhen VisuCA Key Lab, SIAT, Chinese Academy of Sciences. zl.cheng@siat.ac.cn"
