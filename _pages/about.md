@@ -24,7 +24,7 @@ I am a PhD candidate at the Shenzhen VisuCA Key Lab, [Shenzhen Institutes of Adv
 
 My research lies at the intersection of computer vision, computer graphics, and generative AI. I develop methods for recovering, representing, and synthesizing 3D environments from limited visual observations by integrating geometric reasoning, explicit scene representations, and learned priors.
 
-My broader research interests include spatial intelligence, geometry-aware generative models, and scalable 3D perception, with potential applications in digital twins, immersive technologies, and embodied AI.
+My broader research interests include spatial intelligence, geometry-aware generative models, world models, and scalable 3D perception, with potential applications in robotic perception, embodied AI, digital twins, and immersive technologies.
 
 I am open to postdoctoral research opportunities, research scientist positions, and international research collaborations, with anticipated PhD completion in June 2027.
 

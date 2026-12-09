@@ -45,3 +45,7 @@ Baseline: `d43545bd58a151d270776733f33829b8b4e7b258`.
 - Added anticipated doctoral completion and research opportunity availability.
 - Retained the online CV link, portrait, existing publication previews, light theme, original accent colors, and atom favicon.
 - Reduced homepage social icon sizes and standardized section headings.
+
+## 2026-12-09 — Future research interests
+
+- Added robotic perception and world models to the homepage's forward-looking research interests and applications.
