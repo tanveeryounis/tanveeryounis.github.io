@@ -30,3 +30,8 @@ The refresh was merged into main in `dd8537894ad5b0edd414ffd398cf6e2e971e7270`. 
 ## 2026-12-09 — Restore original favicon
 
 - Restored the original al-folio atom favicon. The remaining visual and content settings are unchanged.
+
+## 2026-12-09 — Publication previews
+
+- Linked the uploaded E3D-NVS and EGSplat animations and survey figure to their bibliography entries.
+- Retained the existing SplatFusion preview and publication ordering.
