@@ -233,6 +233,7 @@ exclude:
   - _news/
   - _teachings/
   - assets/pdf/example_pdf.pdf
+  - assets/rendercv/rendercv_output/
   - CHANGELOG.md
   - purgecss.config.js
   - README.md
