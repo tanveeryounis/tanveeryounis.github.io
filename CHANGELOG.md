@@ -26,3 +26,7 @@ The refresh was merged into main in `dd8537894ad5b0edd414ffd398cf6e2e971e7270`. 
 - Verified and added DOI links and full author names for the 2023 ICAI paper and 2019 Springer chapter.
 - Updated the online CV to match the corrected bibliography.
 - Preserved existing publication order and excluded non-public manuscripts.
+
+## 2026-12-09 — Restore original favicon
+
+- Restored the original al-folio atom favicon. The remaining visual and content settings are unchanged.
