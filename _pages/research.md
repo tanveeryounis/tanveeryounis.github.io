@@ -4,22 +4,35 @@ title: Research
 permalink: /research/
 nav: true
 nav_order: 1
-description: Geometry and generative priors for 3D reconstruction from limited observations.
+description: Geometry, neural rendering, and generative models for 3D perception from limited observations.
 ---
 
-## Sparse-view 3D reconstruction
+My research addresses a central question in computer vision and computer graphics: how can reliable 3D representations be recovered from incomplete visual observations? I investigate the interplay between geometric evidence, explicit scene representations, and learned generative priors.
 
-Reconstruction from a small number of widely separated images is underconstrained. My work investigates how multiview evidence and generative priors can improve the geometric consistency and completeness of Gaussian scene representations.
+## Geometry-Aware 3D Reconstruction
 
-- **SplatFusion** — temporal diffusion guidance for completing scenes from sparse views. [Paper](https://doi.org/10.1109/3DV69130.2026.00179) · [Project](https://tanveeryounis.github.io/splatfusion/)
-- **EGSplat** — primitive-level multiview evidence to guide sparse-view Gaussian Splatting optimization. [Preprint](https://arxiv.org/abs/2612.05541) · [Project](https://tanveeryounis.github.io/EGSplat/)
+Sparse and widely separated viewpoints provide insufficient constraints for conventional 3D reconstruction. I investigate how the reliability of multiview observations can guide scene optimization and reduce geometric ambiguity.
 
-## Single-image novel view synthesis
+In **EGSplat**, primitive-level multiview evidence regulates geometric refinement and topology adaptation in Gaussian Splatting. This allows the optimization to respond to the geometric support available in different regions of a scene.
 
-Single-image reconstruction requires reasoning about geometry, scale, and occluded regions without known camera poses. I investigate explicit 3D representations and image refinement as an alternative to purely generative view synthesis.
+[arXiv](https://arxiv.org/abs/2612.05541) · [Project](https://tanveeryounis.github.io/EGSplat/)
 
-- **E3D-NVS** — focal-length and scale estimation from an explicit point cloud, followed by novel view rendering and refinement. [Paper](https://doi.org/10.1016/j.cag.2026.104640) · [Project](https://github.com/tanveeryounis/E3D-NVS)
+## Generative AI for 3D Scene Completion
 
-## Research directions
+Unobserved regions remain difficult to reconstruct even when the visible geometry is accurate. My work explores how pretrained generative models can provide complementary visual information while maintaining consistency with the reconstructed scene.
 
-My broader interests include robust 3D reconstruction in challenging acquisition conditions, geometry-aware generative models, and practical computer vision systems. 
+In **SplatFusion**, scene-consistent temporal guidance integrates video diffusion priors into sparse-view 3D scene completion without retraining the diffusion model.
+
+[Paper](https://doi.org/10.1109/3DV69130.2026.00179) · [Project](https://tanveeryounis.github.io/splatfusion/)
+
+## Single-Image 3D Perception and Neural Rendering
+
+Recovering 3D structure from a single unposed image requires resolving geometric scale and camera ambiguity while reasoning about unobserved surfaces.
+
+In **E3D-NVS**, explicit point cloud reconstruction, focal-length estimation, and image refinement support calibration-free novel view synthesis from a single image.
+
+[Paper](https://doi.org/10.1016/j.cag.2026.104640) · [Project repository](https://github.com/tanveeryounis/E3D-NVS)
+
+## Future Research Directions
+
+I am interested in extending geometry-aware 3D perception and generative modeling toward spatial intelligence and world models. Potential directions include scalable reconstruction and scene understanding, geometry-aware generation, and the integration of 3D representations with robotic perception and embodied AI. These directions also have potential applications in digital twins and immersive technologies.

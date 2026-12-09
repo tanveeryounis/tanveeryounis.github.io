@@ -4,7 +4,7 @@ cv:
   email: younis@siat.ac.cn
   location: Shenzhen, China
   image: ""
-  summary: PhD candidate in 3D computer vision and neural rendering at SIAT, Chinese Academy of Sciences. Research focuses on sparse-view reconstruction, novel view synthesis, Gaussian Splatting, and generative diffusion models.
+  summary: PhD candidate at SIAT, Chinese Academy of Sciences, working at the intersection of 3D computer vision, neural rendering, and generative AI. Research focuses on recovering and synthesizing 3D scenes from limited observations using geometric reasoning, explicit representations, and diffusion priors.
 
   social_networks:
     - network: GitHub
@@ -20,6 +20,7 @@ cv:
         start_date: 2023-09-01
         end_date: present
         highlights:
+          - "Expected completion: June 2027"
           - "Supervisor: Prof. Zhanglin Cheng, Shenzhen VisuCA Key Lab"
           - "Research: 3D Gaussian Splatting, Novel View Synthesis, Sparse-View Reconstruction"
 
@@ -42,7 +43,7 @@ cv:
         highlights:
           - "Final Year Project: Face Recognition System using PCA in MATLAB"
 
-    Experience:
+    Research Experience:
       - company: Shenzhen VisuCA Key Laboratory, SIAT
         position: Doctoral Researcher
         location: Shenzhen, China
@@ -51,14 +52,25 @@ cv:
         highlights:
           - "Sparse-view reconstruction using Gaussian Splatting and diffusion priors"
           - "Calibration-free novel view synthesis from a single image"
+          - "Research on multiview evidence-guided optimization and sparse-view 3D reconstruction"
+      - company: National Textile University
+        position: Master’s Researcher
+        location: Faisalabad, Pakistan
+        start_date: 2016-09-01
+        end_date: 2018-06-30
+        highlights:
+          - "Developed a camera-based air-writing gesture recognition system for interactive smart classrooms using C++ and OpenCV."
+
+    Teaching Experience:
       - company: Riphah International University
         position: Lecturer
         location: Faisalabad, Pakistan
         start_date: 2018-07-01
         end_date: 2023-01-01
         highlights:
-          - "Taught undergraduate courses in Computer Science and Programming"
-          - "Supervised student projects in computer vision and software development"
+          - "Courses taught: Computer Graphics, Artificial Intelligence, Machine Learning, Data Structures & Algorithms, and Object-Oriented Programming."
+          - "Designed course syllabi, lecture materials, and assessments."
+          - "Supervised and mentored undergraduate students in final-year projects and applied research."
 
       - company: NFC-IEFR
         position: Laboratory Engineer
@@ -66,7 +78,8 @@ cv:
         start_date: 2016-01-01
         end_date: 2018-06-30
         highlights:
-          - "Conducted programming and computer science laboratory sessions"
+          - "Managed computer science laboratories and assisted students with practical coursework and projects."
+          - "Laboratory instruction: Artificial Intelligence, Machine Learning, Data Structures & Algorithms, and Object-Oriented Programming."
 
     Publications:
       - title: "SplatFusion: Training-Free 3D Scene Completion from Sparse Views Using Temporal Diffusion Priors and Gaussian Splatting"
@@ -109,18 +122,36 @@ cv:
         awarder: National Textile University
         summary: "Awarded for achieving first position in MS Computer Science."
 
+      - title: Punjab Educational Endowment Fund (PEEF) Scholarship
+        date: 2016
+      - title: Winner, Web Programming Competition
+        awarder: National Textile University
+        date: 2015
+      - title: Winner, Speed Programming Competition
+        awarder: NFC-IEFR
+        date: 2014
+
+    Academic Service:
+      - bullet: "Journal Reviewer, IEEE Transactions on Multimedia (TMM), 2026"
+      - bullet: "Conference Reviewer, International Conference on 3D Vision (3DV 2027), 2026"
+      - bullet: "Conference Moderator, NCMR 2019, University of Okara, Pakistan"
+
     Skills:
-      - name: Programming Languages
-        icon: fa-solid fa-code
-        keywords: "Python, C/C++, MATLAB, C#, SQL"
-
-      - name: Computer Vision & AI
+      - name: 3D Vision and Generative Models
         icon: fa-solid fa-eye
-        keywords: "3D Gaussian Splatting, Novel View Synthesis, Deep Learning, Generative Models, Sparse-View Reconstruction, Point Cloud Processing"
-
-      - name: Tools & Frameworks
+        keywords: ["3D Gaussian Splatting (3DGS)", "Diffusion Models"]
+      - name: Deep Learning and Computer Vision
+        icon: fa-solid fa-code
+        keywords: ["PyTorch", "OpenCV", "Open3D"]
+      - name: Programming
+        icon: fa-solid fa-code
+        keywords: ["Python", "C/C++", "MATLAB", "C#", "SQL"]
+      - name: 3D Graphics and Development
+        icon: fa-solid fa-cube
+        keywords: ["Blender", "Unity3D"]
+      - name: Computing and Scientific Writing
         icon: fa-solid fa-wrench
-        keywords: "PyTorch, OpenCV, Open3D, Blender, Unity3D, Linux, Git, LaTeX"
+        keywords: ["Linux", "Git", "LaTeX (Overleaf, TeXstudio)"]
 
     Languages:
       - name: English

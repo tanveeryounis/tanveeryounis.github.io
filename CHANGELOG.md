@@ -49,3 +49,13 @@ Baseline: `d43545bd58a151d270776733f33829b8b4e7b258`.
 ## 2026-12-09 — Future research interests
 
 - Added robotic perception and world models to the homepage's forward-looking research interests and applications.
+
+## 2026-12-09 — Research, projects, publications and online CV
+
+Baseline: `dda70ae5af4c65f192ddd6ee6abe7e3f930e713b`.
+
+- Organized the Research page around three established scientific themes and future directions, including robotic perception and world models.
+- Matched the visual presentation of all three research projects using the uploaded result animations.
+- Improved publication link labels, author visibility and year-heading readability; retained chronological grouping and the six public entries.
+- Synchronized the online CV with the public academic record, including expected completion, research and teaching experience, distinctions, service and technical skills.
+- Preserved the original theme, favicon, homepage, and online-only CV; did not add nonpublic manuscripts or claim source code availability.
