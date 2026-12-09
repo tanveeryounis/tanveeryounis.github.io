@@ -71,3 +71,7 @@ Baseline: `b26e4661803a0bd0bb71dfb5ad124f8cce271d0b`.
 ## 2026-12-09 — CV print heading
 
 - Hidden the page title and introductory description in the printed CV only. The online header remains unchanged.
+
+## 2026-12-09 — Additional publication thumbnails
+
+- Linked the uploaded PNG previews for the ICAI 2023 paper and Springer 2019 chapter.
