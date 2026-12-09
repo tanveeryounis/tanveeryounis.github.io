@@ -13,4 +13,10 @@ Baseline: `881ab130d805a064eee2a1f8f5562493910c1435`.
 - Disabled automatic CV PDF generation on push; manual rendering remains available.
 - Updated the deployment workflow to use a supported Ruby 3.3 patch release after the previous version failed on the runner.
 
-The refresh is isolated on the website-refresh branch for review. The original main branch is unchanged until merge. To reverse the refresh after merge, revert its merge commit rather than rewriting history.
+The refresh was merged into main in `dd8537894ad5b0edd414ffd398cf6e2e971e7270`. Revert the relevant commit to roll back without rewriting history.
+
+## 2026-12-09 — Restore original visual theme
+
+- Restored the original al-folio accent colors from the pre-refresh version.
+- Disabled dark mode so the site uses its original light theme consistently.
+- Preserved the revised website content and online CV.
