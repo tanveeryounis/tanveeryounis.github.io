@@ -215,6 +215,29 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
+// Compact social links on the academic homepage.
+.homepage-social .contact-icons {
+  font-size: 2rem;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    margin: 0.25rem;
+
+    img,
+    svg {
+      width: 1.8rem;
+      height: 1.8rem;
+      margin-bottom: 0;
+    }
+
+    svg image {
+      width: 1.8rem;
+      height: 1.8rem;
+    }
+  }
+}
+
 .wechat-modal {
   display: none;
   position: fixed;

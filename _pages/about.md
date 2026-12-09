@@ -2,9 +2,9 @@
 layout: about
 title: Home
 permalink: /
-subtitle: > 
-  3D Computer Vision &amp; Applied AI Research · PhD Candidate at
-  <a href="https://www.siat.ac.cn/en/">SIAT, Chinese Academy of Sciences</a>
+subtitle: >
+  <strong>3D Computer Vision · Neural Rendering · Generative AI</strong><br>
+  PhD Candidate | <a href="https://www.siat.ac.cn/en/">Chinese Academy of Sciences</a>
 profile:
   align: right
   image: prof_pic.jpg
@@ -20,20 +20,24 @@ latest_posts:
   enabled: false
 ---
 
-I am a PhD candidate at the Shenzhen VisuCA Key Lab, [Shenzhen Institutes of Advanced Technology (SIAT)](https://www.siat.ac.cn/en/), Chinese Academy of Sciences, supervised by Prof. Zhanglin Cheng. My research addresses 3D scene reconstruction and novel view synthesis from sparse or single-image observations.
+I am a PhD candidate at the Shenzhen VisuCA Key Lab, [Shenzhen Institutes of Advanced Technology (SIAT)](https://www.siat.ac.cn/en/), Chinese Academy of Sciences (CAS), supervised by Prof. Zhanglin Cheng.
 
-I study how geometric constraints and learned generative priors can be combined to recover reliable 3D representations when visual observations are limited. My recent work spans explicit point cloud reconstruction, Gaussian Splatting, and video diffusion-guided scene completion.
+My research lies at the intersection of computer vision, computer graphics, and generative AI. I develop methods for recovering, representing, and synthesizing 3D environments from limited visual observations by integrating geometric reasoning, explicit scene representations, and learned priors.
 
-<div class="d-flex flex-wrap" style="gap: .5rem; margin: 1.25rem 0;">
-  <a class="btn btn-outline-primary" href="{{ '/cv/' | relative_url }}">View CV</a>
-  <a class="btn btn-outline-primary" href="{{ '/publications/' | relative_url }}">Publications</a>
-  <a class="btn btn-outline-primary" href="https://github.com/tanveeryounis">GitHub</a>
+My broader research interests include spatial intelligence, geometry-aware generative models, and scalable 3D perception, with potential applications in digital twins, immersive technologies, and embodied AI.
+
+I am open to postdoctoral research opportunities, research scientist positions, and international research collaborations, with anticipated PhD completion in June 2027.
+
+<div class="d-flex flex-wrap" style="gap: 0.5rem; margin: 1.25rem 0;">
+  <a class="btn btn-sm z-depth-0" style="border: 1px solid var(--global-theme-color); color: var(--global-theme-color);" href="{{ '/cv/' | relative_url }}">View CV</a>
+  <a class="btn btn-sm z-depth-0" style="border: 1px solid var(--global-theme-color); color: var(--global-theme-color);" href="{{ '/publications/' | relative_url }}">Publications</a>
+  <a class="btn btn-sm z-depth-0" style="border: 1px solid var(--global-theme-color); color: var(--global-theme-color);" href="https://github.com/tanveeryounis">GitHub</a>
 </div>
 
-## Research interests
+## Research Interests
 
-- **3D computer vision:** sparse-view reconstruction, multiview geometry, and single-image 3D reconstruction.
-- **Neural rendering:** Gaussian Splatting, novel view synthesis, and geometric consistency.
-- **Generative models:** diffusion priors for 3D scene completion and reconstruction.
+- **3D Computer Vision:** 3D reconstruction, multiview geometry, and single-image perception.
+- **Neural Rendering:** Gaussian Splatting, novel view synthesis, and geometric consistency.
+- **Generative AI:** diffusion models and geometry-aware scene completion.
 
-I am interested in research collaborations and opportunities in 3D vision, neural rendering, and applied AI.
+[Research directions]({{ '/research/' | relative_url }})

@@ -35,3 +35,13 @@ The refresh was merged into main in `dd8537894ad5b0edd414ffd398cf6e2e971e7270`. 
 
 - Linked the uploaded E3D-NVS and EGSplat animations and survey figure to their bibliography entries.
 - Retained the existing SplatFusion preview and publication ordering.
+
+## 2026-12-09 — Homepage research positioning
+
+Baseline: `d43545bd58a151d270776733f33829b8b4e7b258`.
+
+- Fixed the site title so the full name appears in the homepage heading and page metadata.
+- Refined the biography and research interests; distinguished established research expertise from future application interests.
+- Added anticipated doctoral completion and research opportunity availability.
+- Retained the online CV link, portrait, existing publication previews, light theme, original accent colors, and atom favicon.
+- Reduced homepage social icon sizes and standardized section headings.
