@@ -20,3 +20,9 @@ The refresh was merged into main in `dd8537894ad5b0edd414ffd398cf6e2e971e7270`. 
 - Restored the original al-folio accent colors from the pre-refresh version.
 - Disabled dark mode so the site uses its original light theme consistently.
 - Preserved the revised website content and online CV.
+
+## 2026-12-09 — Publication metadata verification
+
+- Verified and added DOI links and full author names for the 2023 ICAI paper and 2019 Springer chapter.
+- Updated the online CV to match the corrected bibliography.
+- Preserved existing publication order and excluded non-public manuscripts.

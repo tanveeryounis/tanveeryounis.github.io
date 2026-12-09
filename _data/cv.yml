@@ -87,10 +87,12 @@ cv:
         url: https://arxiv.org/abs/2507.16406
       - title: "An Efficient Ensemble Approach for Fake Reviews Detection"
         publisher: International Conference on Artificial Intelligence (ICAI), 2023
-        summary: "A. Iqbal, M. A. Rauf, M. Zubair, T. Younis. pp. 70–75."
+        summary: "Asif Iqbal, Muhammad Arslan Rauf, Muhammad Zubair Aslam, Tanveer Younis. pp. 70–75."
+        url: https://doi.org/10.1109/ICAI58407.2023.10136652
       - title: "A Review of Current Security Issues in Internet of Things"
         publisher: Springer, 2019
-        summary: "M. Ahmad, T. Younis, M. A. Habib, R. Ashraf, S. H. Ahmed. pp. 11–23."
+        summary: "Mudassar Ahmad, Tanveer Younis, Muhammad Asif Habib, Rehan Ashraf, Syed Hassan Ahmed. pp. 11–23."
+        url: https://doi.org/10.1007/978-3-319-99966-1_2
 
     Awards:
       - title: CAS-ANSO Scholarship
