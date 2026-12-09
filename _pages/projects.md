@@ -1,65 +1,44 @@
 ---
 layout: page
-title: projects
+title: Projects
 permalink: /projects/
-description: A growing collection of your cool projects.
-nav: false
+nav: true
 nav_order: 3
-display_categories: [work, fun]
-horizontal: false
+description: Selected research projects in 3D computer vision and neural rendering.
 ---
 
-<!-- pages/projects.md -->
-<div class="projects">
-{% if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {% for category in page.display_categories %}
-  <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{{ category }}</h2>
-  </a>
-  {% assign categorized_projects = site.projects | where: "category", category %}
-  {% assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal %}
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
+<div class="row align-items-center my-4">
+  <div class="col-sm-4 mb-3 mb-sm-0">
+    <img class="img-fluid rounded" src="{{ '/assets/img/publication_preview/splatfusion.gif' | relative_url }}" alt="SplatFusion reconstruction and novel view synthesis results" loading="lazy">
   </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
+  <div class="col-sm-8">
+    <h2>SplatFusion</h2>
+    <p class="text-muted">3DV 2026</p>
+    <p>Training-free 3D scene completion from sparse views using temporal diffusion priors and Gaussian Splatting.</p>
+    <a href="https://tanveeryounis.github.io/splatfusion/">Project</a> · <a href="https://doi.org/10.1109/3DV69130.2026.00179">Paper</a> · <a href="https://github.com/tanveeryounis/splatfusion">GitHub</a>
   </div>
-  {% endif %}
-  {% endfor %}
-
-{% else %}
-
-<!-- Display projects without categories -->
-
-{% assign sorted_projects = site.projects | sort: "importance" %}
-
-  <!-- Generate cards for each project -->
-
-{% if page.horizontal %}
-
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-{% endif %}
 </div>
+
+---
+
+## E3D-NVS
+
+*Computers & Graphics, 2026*
+
+Novel view synthesis from a single unposed image using explicit 3D representation.
+
+[Paper](https://doi.org/10.1016/j.cag.2026.104640) · [GitHub](https://github.com/tanveeryounis/E3D-NVS)
+
+---
+
+## EGSplat
+
+*arXiv, 2026*
+
+Multiview evidence-guided optimization for sparse-view 3D Gaussian Splatting.
+
+[Project](https://tanveeryounis.github.io/EGSplat/) · [Preprint](https://arxiv.org/abs/2612.05541) · [GitHub](https://github.com/tanveeryounis/EGSplat)
+
+---
+
+[GitHub profile](https://github.com/tanveeryounis)

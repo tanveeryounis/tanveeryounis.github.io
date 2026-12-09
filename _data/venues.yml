@@ -1,9 +1,10 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
-
-"PhysRev":
-  url: https://journals.aps.org/
-
-"Vision":
-  color: "#009f36"
+"3DV":
+  url: https://3dvconf.github.io/2026/
+  color: "#245b9e"
+"arXiv":
+  url: https://arxiv.org/
+  color: "#5b6472"
+"ICAI":
+  color: "#245b9e"
+"Springer":
+  color: "#245b9e"
