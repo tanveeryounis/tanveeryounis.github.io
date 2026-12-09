@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-research",
           title: "Research",
-          description: "Geometry and generative priors for 3D reconstruction from limited observations.",
+          description: "Geometry, neural rendering, and generative models for 3D perception from limited observations.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/research/";
@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-projects",
           title: "Projects",
-          description: "Selected research projects in 3D computer vision and neural rendering.",
+          description: "Selected research projects in 3D computer vision, neural rendering, and generative AI.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
