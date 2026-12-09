@@ -1,0 +1,94 @@
+<style media="print">
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+
+  html,
+  body {
+    width: auto !important;
+    min-width: 0 !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #fff !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  body > header,
+  body > footer,
+  #toc-sidebar,
+  #back-to-top,
+  #progress,
+  .cv-print-button,
+  .d-print-none,
+  .post-header .fa-file-pdf,
+  body > [role="main"] > .row > .col-sm-3 {
+    display: none !important;
+  }
+
+  body > [role="main"] {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  body > [role="main"] > .row {
+    display: block !important;
+    margin: 0 !important;
+  }
+
+  body > [role="main"] > .row > .col-sm-9 {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .post,
+  .post > article,
+  .cv,
+  .cv .card,
+  .cv .list-group {
+    display: block !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  .cv .card {
+    break-inside: auto;
+    page-break-inside: auto;
+    box-shadow: none !important;
+  }
+
+  .cv .card-title,
+  .cv h6,
+  .post-header {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .cv .list-group-item,
+  .cv .skill-item,
+  .cv tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .cv p.location {
+    white-space: normal;
+  }
+
+  .cv a[href]::after,
+  .post-header a[href]::after {
+    content: none !important;
+  }
+
+  .cv .anchor {
+    display: none;
+  }
+</style>

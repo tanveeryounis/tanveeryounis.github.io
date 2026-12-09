@@ -59,3 +59,11 @@ Baseline: `dda70ae5af4c65f192ddd6ee6abe7e3f930e713b`.
 - Improved publication link labels, author visibility and year-heading readability; retained chronological grouping and the six public entries.
 - Synchronized the online CV with the public academic record, including expected completion, research and teaching experience, distinctions, service and technical skills.
 - Preserved the original theme, favicon, homepage, and online-only CV; did not add nonpublic manuscripts or claim source code availability.
+
+## 2026-12-09 — Online CV print view
+
+Baseline: `b26e4661803a0bd0bb71dfb5ad124f8cce271d0b`.
+
+- Added a Print / Save PDF button using the browser's native print dialog.
+- Added CV-only A4 print styles that hide navigation, sidebar, footer and print controls, expand the central content, and preserve the existing CV typography and card structure.
+- Kept the screen layout and CV data unchanged; no PDF file is generated or attached by the site.
